@@ -8,6 +8,10 @@
   const loader = document.getElementById('loader');
   const nav = document.getElementById('nav');
 
+  // chama 3D do hero: com "reduzir movimento", fica parada no pôster
+  const chama3d = document.querySelector('.hero-video');
+  if (chama3d && reduzir) { chama3d.removeAttribute('autoplay'); chama3d.pause(); }
+
   // ---------- carregamento → entrada do hero ----------
   const inicio = performance.now();
   function entrar() {
